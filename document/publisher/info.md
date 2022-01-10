@@ -1,0 +1,2 @@
+Publisher (publisher) has value type object with the mandatory properties Category (category), Name (name) and Namespace (namespace)
+and provides information on the publishing entity. The 2 other optional properties are: contact_details and issuing_authority.
